@@ -3,10 +3,10 @@ name: ci
 on:
   push:
     branches:
-      - main
+      - archives
   pull_request:
     branches:
-      - main
+      - archives
 
 jobs:
   ci:
